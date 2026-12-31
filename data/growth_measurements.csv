@@ -1,0 +1,31 @@
+date,day,plant_id,group,height_cm,num_leaves,general_state,water_ml,observations
+2026-03-01,0,P01,A,4.2,2,bonne,100,RAS
+2026-03-01,0,P02,A,4.0,2,bonne,100,RAS
+2026-03-01,0,P03,A,4.3,2,bonne,100,RAS
+2026-03-01,0,P04,A,4.1,2,bonne,100,RAS
+2026-03-01,0,P05,A,4.2,2,bonne,100,RAS
+2026-03-01,0,P06,B,4.1,2,bonne,200,RAS
+2026-03-01,0,P07,B,4.3,2,bonne,200,RAS
+2026-03-01,0,P08,B,4.0,2,bonne,200,RAS
+2026-03-01,0,P09,B,4.2,2,bonne,200,RAS
+2026-03-01,0,P10,B,4.1,2,bonne,200,RAS
+2026-03-01,0,P11,C,4.3,2,bonne,0,RAS
+2026-03-01,0,P12,C,4.1,2,bonne,0,RAS
+2026-03-01,0,P13,C,4.2,2,bonne,0,RAS
+2026-03-01,0,P14,C,4.0,2,bonne,0,RAS
+2026-03-01,0,P15,C,4.2,2,bonne,0,RAS
+2026-03-04,3,P01,A,6.5,2,bonne,100,Croissance reguliere
+2026-03-04,3,P02,A,6.2,2,bonne,100,Croissance reguliere
+2026-03-04,3,P03,A,6.7,2,bonne,100,Croissance reguliere
+2026-03-04,3,P04,A,6.4,2,bonne,100,Croissance reguliere
+2026-03-04,3,P05,A,6.6,2,bonne,100,Croissance reguliere
+2026-03-04,3,P06,B,6.8,2,moyenne,200,Legere saturation
+2026-03-04,3,P07,B,6.9,2,moyenne,200,Legere saturation
+2026-03-04,3,P08,B,6.4,2,moyenne,200,Legere saturation
+2026-03-04,3,P09,B,6.7,2,moyenne,200,Legere saturation
+2026-03-04,3,P10,B,6.5,2,moyenne,200,Legere saturation
+2026-03-04,3,P11,C,5.1,2,moyenne,0,Debut stress hydrique
+2026-03-04,3,P12,C,4.9,2,moyenne,0,Debut stress hydrique
+2026-03-04,3,P13,C,5.2,2,moyenne,0,Debut stress hydrique
+2026-03-04,3,P14,C,4.8,2,moyenne,0,Debut stress hydrique
+2026-03-04,3,P15,C,5.0,2,moyenne,0,Debut stress hydrique
