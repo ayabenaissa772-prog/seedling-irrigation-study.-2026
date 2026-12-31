@@ -1,0 +1,31 @@
+date,day,plant_id,group,water_ml,notes
+2026-03-01,0,P01,A,100,Initial irrigation
+2026-03-01,0,P02,A,100,Initial irrigation
+2026-03-01,0,P03,A,100,Initial irrigation
+2026-03-01,0,P04,A,100,Initial irrigation
+2026-03-01,0,P05,A,100,Initial irrigation
+2026-03-01,0,P06,B,200,Initial excess irrigation
+2026-03-01,0,P07,B,200,Initial excess irrigation
+2026-03-01,0,P08,B,200,Initial excess irrigation
+2026-03-01,0,P09,B,200,Initial excess irrigation
+2026-03-01,0,P10,B,200,Initial excess irrigation
+2026-03-01,0,P11,C,0,No irrigation
+2026-03-01,0,P12,C,0,No irrigation
+2026-03-01,0,P13,C,0,No irrigation
+2026-03-01,0,P14,C,0,No irrigation
+2026-03-01,0,P15,C,0,No irrigation
+2026-03-04,3,P01,A,100,Normal
+2026-03-04,3,P02,A,100,Normal
+2026-03-04,3,P03,A,100,Normal
+2026-03-04,3,P04,A,100,Normal
+2026-03-04,3,P05,A,100,Normal
+2026-03-04,3,P06,B,200,Wet substrate
+2026-03-04,3,P07,B,200,Wet substrate
+2026-03-04,3,P08,B,200,Wet substrate
+2026-03-04,3,P09,B,200,Wet substrate
+2026-03-04,3,P10,B,200,Wet substrate
+2026-03-04,3,P11,C,0,Dry substrate
+2026-03-04,3,P12,C,0,Dry substrate
+2026-03-04,3,P13,C,0,Dry substrate
+2026-03-04,3,P14,C,0,Dry substrate
+2026-03-04,3,P15,C,0,Dry substrate
